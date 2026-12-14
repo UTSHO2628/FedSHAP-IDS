@@ -1,2 +1,0 @@
-dataset,model,best_iteration,model_bytes,acc,f1_macro,f1_weighted,auc_macro
-cic,central_balanced,87,4780886,0.9942328390817523,0.7707734172889873,0.9941825044826668,0.9990751580381033
